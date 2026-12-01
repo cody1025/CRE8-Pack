@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = ".github/workflows/discord-notify.yml"
+hash = "f964be219dd070a9cd116626f66f958f8c20c5d0210e24551dd0072bfca28ca6"
+
+[[files]]
 file = "config/EasyMSC/bans.json"
 hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
 
@@ -853,6 +857,26 @@ file = "config/xaeropatreon.txt"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
+file = "discord-button-test-2026-11-26.txt"
+hash = "7f1bbd09931bd5acf6c9b38ea04f7e84eb16a5104cad85103a2b23ce5bb66ee7"
+
+[[files]]
+file = "discord-buttons-test.txt"
+hash = "56fd93919553c70aac29a796376229791a684c1c82908e1d8d0ec53289bf3c04"
+
+[[files]]
+file = "discord-embed-box-test.txt"
+hash = "1fa4708d31de6256aae5fe4c14d26864a83ea0b2bc6e3278b8ad0e18e28cb4a4"
+
+[[files]]
+file = "discord-notification-test.txt"
+hash = "4d90df7e411cd1acbabb21aa621757c392def57e2cbf6c1c79699b27e48d615f"
+
+[[files]]
+file = "discord-packwiz-format-test.txt"
+hash = "26bf6cf3bc21b58f3f04a74297c265fbcee3a46b1c43886de0b4e217ff5f3cf8"
+
+[[files]]
 file = "mods/AI-Improvements-1.21-0.5.3.jar"
 hash = "795618769ff1ac782750be9e8faaf3e3d212f1687c3baab98c1282a98a63a41e"
 
@@ -1006,17 +1030,12 @@ hash = "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde"
 
 [[files]]
 file = "mods/discord-chat-connect.pw.toml"
-hash = "8174e5752897d3e0f9d6bcc20cad1a3c25cac03d4b8f2e0de39f2eeead47d81a"
+hash = "8f91fc53863ce938717bd15518ee524f1d326521cc8ee02b45ef6232b5fc2491"
 metafile = true
 
 [[files]]
 file = "mods/discord_chat_mod-neoforge-1.21.1-2.8.0.jar"
 hash = "107ac512dd6f6dccd1be5c029f1c6b11ab3eb256083e6aa2421e6764055633bf"
-
-[[files]]
-file = "mods/discord_chat_mod.pw.toml"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-metafile = true
 
 [[files]]
 file = "mods/dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar"
