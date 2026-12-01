@@ -1030,7 +1030,7 @@ hash = "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde"
 
 [[files]]
 file = "mods/discord-chat-connect.pw.toml"
-hash = "8f91fc53863ce938717bd15518ee524f1d326521cc8ee02b45ef6232b5fc2491"
+hash = "8174e5752897d3e0f9d6bcc20cad1a3c25cac03d4b8f2e0de39f2eeead47d81a"
 metafile = true
 
 [[files]]
