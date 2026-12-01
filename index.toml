@@ -997,6 +997,11 @@ file = "mods/curios-neoforge-9.5.1+1.21.1.jar"
 hash = "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde"
 
 [[files]]
+file = "mods/discord-chat-connect.pw.toml"
+hash = "6ec39e8af4a24b9fb50a063ea5394bf118faaa56ee2a0395296997ddad1b6c6c"
+metafile = true
+
+[[files]]
 file = "mods/dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar"
 hash = "78cb67c9faeff5d1cb4da48d41e48ecc47baddaaec0f792e6edc8207aee0ab8e"
 
