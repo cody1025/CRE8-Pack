@@ -1005,8 +1005,18 @@ file = "mods/curios-neoforge-9.5.1+1.21.1.jar"
 hash = "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde"
 
 [[files]]
+file = "mods/discord-chat-connect.pw.toml"
+hash = "8174e5752897d3e0f9d6bcc20cad1a3c25cac03d4b8f2e0de39f2eeead47d81a"
+metafile = true
+
+[[files]]
 file = "mods/discord_chat_mod-neoforge-1.21.1-2.8.0.jar"
 hash = "107ac512dd6f6dccd1be5c029f1c6b11ab3eb256083e6aa2421e6764055633bf"
+
+[[files]]
+file = "mods/discord_chat_mod.pw.toml"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+metafile = true
 
 [[files]]
 file = "mods/dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar"
