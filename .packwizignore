@@ -4,3 +4,5 @@ config/packupdater.properties
 *.bak
 erscodycDownloadsCRE8-Pack*
 mods/invtools-neoforge-1.21.1-3.0.jar
+
+.github/

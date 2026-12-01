@@ -1,1 +1,0 @@
-Test push to verify the CRE8 SMP Packwiz-style Discord changelog notification workflow.
