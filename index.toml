@@ -1029,11 +1029,6 @@ file = "mods/curios-neoforge-9.5.1+1.21.1.jar"
 hash = "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde"
 
 [[files]]
-file = "mods/discord-chat-connect.pw.toml"
-hash = "4c7d058ed29d4ef55084525aac1d07fd6c0ea6353deb91de27c2f521de5c1d84"
-metafile = true
-
-[[files]]
 file = "mods/discord_chat_mod-neoforge-1.21.1-2.8.0.jar"
 hash = "107ac512dd6f6dccd1be5c029f1c6b11ab3eb256083e6aa2421e6764055633bf"
 
