@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = ".github/workflows/discord-notify.yml"
-hash = "f964be219dd070a9cd116626f66f958f8c20c5d0210e24551dd0072bfca28ca6"
+hash = "2e86d5bebfb58012362778d281dd0b7bf4a0cfcfcb0eacbb1f9eb4676dbff59e"
 
 [[files]]
 file = "config/EasyMSC/bans.json"
@@ -858,15 +858,15 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "discord-button-test-2026-11-26.txt"
-hash = "7f1bbd09931bd5acf6c9b38ea04f7e84eb16a5104cad85103a2b23ce5bb66ee7"
+hash = "4f9f115c9963a9b7673a77e3d661ca88232b87c7b5246fa95682e92682ef6e42"
 
 [[files]]
 file = "discord-buttons-test.txt"
-hash = "56fd93919553c70aac29a796376229791a684c1c82908e1d8d0ec53289bf3c04"
+hash = "6052a8ccefa300a7c412d22f2b4b64000a6b4cfd250ec741ae7630178d6e3e66"
 
 [[files]]
 file = "discord-embed-box-test.txt"
-hash = "1fa4708d31de6256aae5fe4c14d26864a83ea0b2bc6e3278b8ad0e18e28cb4a4"
+hash = "bb0955bc20415deeb336eaa80aa0a893ca97c4f53a2f5109c155a36d154d68be"
 
 [[files]]
 file = "discord-notification-test.txt"
@@ -874,7 +874,7 @@ hash = "4d90df7e411cd1acbabb21aa621757c392def57e2cbf6c1c79699b27e48d615f"
 
 [[files]]
 file = "discord-packwiz-format-test.txt"
-hash = "26bf6cf3bc21b58f3f04a74297c265fbcee3a46b1c43886de0b4e217ff5f3cf8"
+hash = "c4352ff0f4e723ef19f6b36b40c7625f43d6ce61cf5c0a9b3fdfe3df5e92e197"
 
 [[files]]
 file = "mods/AI-Improvements-1.21-0.5.3.jar"
