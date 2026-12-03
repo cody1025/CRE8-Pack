@@ -1006,6 +1006,11 @@ hash = "6ec39e8af4a24b9fb50a063ea5394bf118faaa56ee2a0395296997ddad1b6c6c"
 metafile = true
 
 [[files]]
+file = "mods/distant-horizons.pw.toml"
+hash = "2e3011cf8c6a2666b1c2777c1a5e5b1afdddc69d1037ca9131a0d795a0864135"
+metafile = true
+
+[[files]]
 file = "mods/dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.jar"
 hash = "78cb67c9faeff5d1cb4da48d41e48ecc47baddaaec0f792e6edc8207aee0ab8e"
 
