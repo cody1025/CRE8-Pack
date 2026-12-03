@@ -845,8 +845,8 @@ file = "config/xaeropatreon.txt"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "downloads"
-hash = "8f8d750b820c0d4044e79e93ac820325e0dd1e349769b3e50f8e71b19383cc33"
+file = "fix-pack.sh"
+hash = "2fc9c26bea7a2681c088118ebf2998418e0860b1e91e7c13e8c609b77a5344bc"
 
 [[files]]
 file = "mods/AI-Improvements-1.21-0.5.3.jar"
