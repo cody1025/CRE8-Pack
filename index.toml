@@ -1125,7 +1125,7 @@ hash = "008068af65deec86382b4fdde61e7f495e54861cc28d5a5b000c32b435213ed3"
 
 [[files]]
 file = "mods/no-chat-reports.pw.toml"
-hash = "0017c6f40afdde31adcc4e930c2f7ab9f4214882c6a4e55c81aca99d2ba13723"
+hash = "d2fcb4783d57651797ca5d19d710fe272e3e10d268db387d5692e684f344bdce"
 metafile = true
 
 [[files]]

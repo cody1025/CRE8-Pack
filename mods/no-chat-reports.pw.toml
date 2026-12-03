@@ -9,5 +9,5 @@ hash = "292a3623b5addb17e9f15681a4f2534562e9882ef809e504f49da4778fafc12e21a71995
 
 [option]
 optional = true
-default = true
+default = false
 description = "Optional chat report protection."
