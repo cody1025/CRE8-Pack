@@ -1124,6 +1124,11 @@ file = "mods/moreculling-neoforge-1.21.1-1.0.10.jar"
 hash = "008068af65deec86382b4fdde61e7f495e54861cc28d5a5b000c32b435213ed3"
 
 [[files]]
+file = "mods/no-chat-reports.pw.toml"
+hash = "0017c6f40afdde31adcc4e930c2f7ab9f4214882c6a4e55c81aca99d2ba13723"
+metafile = true
+
+[[files]]
 file = "mods/observable-5.4.4.jar"
 hash = "f344b47b58f4fd48d1aa95ee4d5c16252b5e5bd39f829fabc96b27097202d2e5"
 
