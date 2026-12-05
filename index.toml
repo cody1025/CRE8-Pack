@@ -5,6 +5,10 @@ file = ".github/workflows/discord-notify.yml"
 hash = "2e86d5bebfb58012362778d281dd0b7bf4a0cfcfcb0eacbb1f9eb4676dbff59e"
 
 [[files]]
+file = "CRE8-CHECK-REPORT.txt"
+hash = "b30ec2f4f9a7ad388ed43ef6c69b2a24105c27e7c696e28b294e2003595359dc"
+
+[[files]]
 file = "config/EasyMSC/bans.json"
 hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
 
