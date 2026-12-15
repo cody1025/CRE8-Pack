@@ -1,8 +1,5 @@
 hash-format = "sha256"
 
-[[files]]
-file = ".github/workflows/discord-notify.yml"
-hash = "2e86d5bebfb58012362778d281dd0b7bf4a0cfcfcb0eacbb1f9eb4676dbff59e"
 
 [[files]]
 file = "config/EasyMSC/bans.json"
@@ -528,9 +525,6 @@ hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
 file = "config/jei/client/default/jei-client.ini"
 hash = "08c99b0664902e0d5e003c1596f756a67da47feb0d0c1dd0d42e2f457061aaf3"
 
-[[files]]
-file = "config/jei/client/default/jei-client.ini.bak.1"
-hash = "d61d3babd11a6ed89c4295055c142a9e26ac0ece7969d96fa33c781c2625669c"
 
 [[files]]
 file = "config/jei/client/default/jei-colors.ini"
@@ -556,9 +550,6 @@ hash = "5b9ef52824f3ca3c053bc3b398bc086344457f7bdcf41a27b7ab1d6f11f8dd61"
 file = "config/jei/client/jei-client.ini"
 hash = "10a6ea2367830c096269054a15a369d51ba6594ec7b89d2943b8e12ef5fa3662"
 
-[[files]]
-file = "config/jei/client/jei-client.ini.bak.1"
-hash = "ca3a885367617451e7b27d4a4cd10af35a1530001f03141e89003f14bf8742a2"
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
@@ -568,25 +559,10 @@ hash = "aa7f381261dcbeed5cd8f2281e80db71afdfd2fdfb7c90c35d4544d14214f2eb"
 file = "config/jei/server/world/default/jei-server.ini"
 hash = "729cd9f0817c7870e5c22d77b4db4b5f98d78c86c6f3214dcb777f5e720ee703"
 
-[[files]]
-file = "config/jei/world/local/New World (1)/lookupHistory.json"
-hash = "1cb18a0061a3a23eee6a767519c9408a7dc6154451f7d270a9d0a588c7a77f23"
 
-[[files]]
-file = "config/jei/world/local/New World/bookmarks.json"
-hash = "ac26b8a9bc44a2b3b8926f6797d1b44845aebb70f9e3b0dde23e2448b1e353fb"
 
-[[files]]
-file = "config/jei/world/local/New World/lookupHistory.json"
-hash = "6bba43c52442a10cb44c0a3cc6f1974f57cd18b04338d7b76eb61b4d7aabfbab"
 
-[[files]]
-file = "config/jei/world/server/godsmp (godsmp_mintservers_com)/bookmarks.json"
-hash = "a70c114077bb92074cda0364a4db9992c79cd992df940f1e268b7b1bbe9cd0fd"
 
-[[files]]
-file = "config/jei/world/server/godsmp (godsmp_mintservers_com)/lookupHistory.json"
-hash = "12465c0ffc50003b72e21dc4f022e926cfbac9d69dfb9a077ff998b583cb0ad3"
 
 [[files]]
 file = "config/letmedespawn/letmedespawn.json5"
@@ -1043,9 +1019,6 @@ hash = "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8"
 file = "mods/forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar"
 hash = "bcbb5d8479032690d53debfcf61c0477080ff6d1d4dae9a9a85122b47377646a"
 
-[[files]]
-file = "mods/ftb-library-neoforge-2101.1.31.jar"
-hash = "3d44705187cf938842e06d484a93e0491b82b0689785e6da4f7cabe40bd88aeb"
 
 [[files]]
 file = "mods/ftb-library-neoforge-2101.1.39.jar"
@@ -1149,9 +1122,6 @@ hash = "77eadbbb7cbd7298d9a99070ebde552b765dd91bdad5054c9f845a17d2931765"
 file = "mods/owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar"
 hash = "5fc306ad3d42e1dc26812f2df856e7c232376405caab6af4f5aaffe89cd2b256"
 
-[[files]]
-file = "mods/packupdater.jar"
-hash = "7219a0b3ed622a68291cf4a013f61c2d0ade8f428d8222a1ee2523169b1f0f37"
 
 [[files]]
 file = "mods/packupdater.pw.toml"
