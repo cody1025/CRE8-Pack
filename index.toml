@@ -1224,3 +1224,9 @@ metafile = true
 [[files]]
 file = "resourcepacks/Bare Bones 1.21.11.zip"
 hash = "698dad3fa24f2d96cf2edf5fbe6ce782adf4180c4d113e79dd0fc75f70617ad3"
+
+[[files]]
+file = "mods/world-host-0.5.2+1.21.1-neoforge.jar"
+hash = "1e7b57741712f80561b40fe93a99c11564147d4ed093cada0d37eb884b32b98a"
+
+
