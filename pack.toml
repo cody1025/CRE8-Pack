@@ -1,12 +1,12 @@
 name = "CRE8 SMP"
 author = "cody"
-version = "1.0.1"
+version = "1.0.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "80b89840e7f6c5b18b53b6ff945c6cf97a9fc2e857edaae8b4c7b3adf0ca602b"
+hash = "3973ad534c3cb10692bcdfbef8ba8ff1a3abff66be1aee471fc1d903a6b4d080"
 
 [versions]
 minecraft = "1.21.1"
