@@ -1021,8 +1021,9 @@ hash = "bcbb5d8479032690d53debfcf61c0477080ff6d1d4dae9a9a85122b47377646a"
 
 
 [[files]]
-file = "mods/ftb-library-neoforge-2101.1.39.jar"
-hash = "ca64bd1b5f335406900f74eeafacea5a3580a3933d61de6b6600a64eb12a9a95"
+file = "mods/ftb-library.pw.toml"
+hash = "4bd0378cb0be2e836bbdb65e4b299d0011fdc7ec5c8edc7cfec61f2b76f3ee3b"
+metafile = true
 
 [[files]]
 file = "mods/ftb-quests-neoforge-2101.1.38.jar"
