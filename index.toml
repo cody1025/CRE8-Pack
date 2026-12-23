@@ -1205,8 +1205,3 @@ hash = "0be723dc4cc9b082a305a6891f75ebac1d3f539a08e3bcea32a62a5ed4c6a060"
 file = "mods/world-host.pw.toml"
 hash = "9355959672f50fd8027c9260fac7de121b6b98b6ca19cf70627ef817ebfd09cc"
 metafile = true
-
-[[files]]
-file = "mods/automodpack.pw.toml"
-hash = "663e7e8352085d1f3065fa9df68b2063ffcea4d3e29f8f8f74dd1b301064a3b5"
-metafile = true
