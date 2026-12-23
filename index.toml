@@ -1147,8 +1147,9 @@ file = "mods/sodium-extra-neoforge-0.9.5+mc1.21.1.jar"
 hash = "37c33efdee16fc515392fd422b6ec8769cbc1079f6a2eb6cff2072411d511faf"
 
 [[files]]
-file = "mods/sodium-neoforge-0.8.13+mc1.21.1.jar"
-hash = "575d187b15328d7bddd8a9b1bee64333c22c14735f5780ec49eac0cd5503c08d"
+file = "mods/sodium-neoforge.pw.toml"
+hash = "d93def030863af198c7e7adfe9f93e29cbf15952706d20c715732a22e13be5a2"
+metafile = true
 
 [[files]]
 file = "mods/titanium-1.21-4.0.51.jar"
