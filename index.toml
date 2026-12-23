@@ -1070,8 +1070,9 @@ file = "mods/kotlinforforge-5.12.0-all.jar"
 hash = "2785a4dd6de5c6c56065fd8eb789c82771bd2ee773c30794c23160a3b2c39139"
 
 [[files]]
-file = "mods/createjs-1.21.1-neoforge-1.1.0.jar"
-hash = "979e6d16eaa6fd004604d7f2150b72a0f9ba23ce87e0b0d077e31918674f33f1"
+file = "mods/kubejs-create.pw.toml"
+hash = "c9be7b6a708231c34a751609b5438e5dc7c1e1f64b75477bebc12a2cdbe30254"
+metafile = true
 
 [[files]]
 file = "mods/kubejs-neoforge-2101.7.2-build.377.jar"
@@ -1130,7 +1131,7 @@ metafile = true
 
 [[files]]
 file = "mods/railways.pw.toml"
-hash = "1da9d07679fcffeba423704cdf56e21b4fbddbec8596223df150c48ddd6ea843"
+hash = "4a8012a590308420e751fd0873fca3efba287e7b4c0aee37042c1b764df46111"
 metafile = true
 
 [[files]]
