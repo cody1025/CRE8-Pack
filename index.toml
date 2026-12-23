@@ -1213,5 +1213,5 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "56ceb8f51f2a71b2f28294afd344d5371460fcce6dd3594a64bc9420b6c52c64"
+hash = "ceb415caf36a497340ec6d94c8ea2fc1d798ba6fe167273b3e065fb56e7cb5dd"
 metafile = true
