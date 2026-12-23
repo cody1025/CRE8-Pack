@@ -1,6 +1,5 @@
 hash-format = "sha256"
 
-
 [[files]]
 file = "config/EasyMSC/bans.json"
 hash = "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
@@ -525,7 +524,6 @@ hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
 file = "config/jei/client/default/jei-client.ini"
 hash = "08c99b0664902e0d5e003c1596f756a67da47feb0d0c1dd0d42e2f457061aaf3"
 
-
 [[files]]
 file = "config/jei/client/default/jei-colors.ini"
 hash = "1372b094bf8f1d444f04cf4da7f9dc05c445d7ab5b3f73ecd7cfbef79ccad1d7"
@@ -550,7 +548,6 @@ hash = "5b9ef52824f3ca3c053bc3b398bc086344457f7bdcf41a27b7ab1d6f11f8dd61"
 file = "config/jei/client/jei-client.ini"
 hash = "10a6ea2367830c096269054a15a369d51ba6594ec7b89d2943b8e12ef5fa3662"
 
-
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
 hash = "aa7f381261dcbeed5cd8f2281e80db71afdfd2fdfb7c90c35d4544d14214f2eb"
@@ -558,11 +555,6 @@ hash = "aa7f381261dcbeed5cd8f2281e80db71afdfd2fdfb7c90c35d4544d14214f2eb"
 [[files]]
 file = "config/jei/server/world/default/jei-server.ini"
 hash = "729cd9f0817c7870e5c22d77b4db4b5f98d78c86c6f3214dcb777f5e720ee703"
-
-
-
-
-
 
 [[files]]
 file = "config/letmedespawn/letmedespawn.json5"
@@ -959,10 +951,6 @@ file = "mods/create_mobile_packages-1.21.1-0.7.8.jar"
 hash = "74a03a7d8112fd9a93d163ce73f34f43b4a0e44f2df6c595cc7ba1a24b40d095"
 
 [[files]]
-file = "mods/createbetterfps-1.21.1-1.1.5.jar"
-hash = "13fff8caa3fd6de652d12f8a989180c502bc11009e2a16bb0f89bb47fa57bac3"
-
-[[files]]
 file = "mods/createcobblestone-1.5.0+neoforge-1.21.1-153.jar"
 hash = "a2c8bffb1ebd3fcc0f381a6be498bc16c6990bd31bff1f5c0852ffe5ed35eaf4"
 
@@ -1019,7 +1007,6 @@ hash = "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8"
 [[files]]
 file = "mods/forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar"
 hash = "bcbb5d8479032690d53debfcf61c0477080ff6d1d4dae9a9a85122b47377646a"
-
 
 [[files]]
 file = "mods/ftb-library.pw.toml"
@@ -1125,7 +1112,6 @@ hash = "77eadbbb7cbd7298d9a99070ebde552b765dd91bdad5054c9f845a17d2931765"
 file = "mods/owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar"
 hash = "5fc306ad3d42e1dc26812f2df856e7c232376405caab6af4f5aaffe89cd2b256"
 
-
 [[files]]
 file = "mods/packupdater.pw.toml"
 hash = "e1dc3f4c7cb2d6c76d84a4c0a86d2ef15a7c79ecf5c298cdcb6dc27bb5da98cd"
@@ -1196,7 +1182,6 @@ metafile = true
 file = "resourcepacks/Bare Bones 1.21.11.zip"
 hash = "698dad3fa24f2d96cf2edf5fbe6ce782adf4180c4d113e79dd0fc75f70617ad3"
 
-
 [[files]]
 file = "config/packupdater.properties"
 hash = "0be723dc4cc9b082a305a6891f75ebac1d3f539a08e3bcea32a62a5ed4c6a060"
@@ -1215,3 +1200,7 @@ metafile = true
 file = "mods/sodium-extra.pw.toml"
 hash = "ceb415caf36a497340ec6d94c8ea2fc1d798ba6fe167273b3e065fb56e7cb5dd"
 metafile = true
+
+[[files]]
+file = "mods/createbetterfps.pw.toml"
+hash = "d5c3446a63d5c28035f7b417132c3afe561959b1d094e1d2e16cddca90f62b89"
