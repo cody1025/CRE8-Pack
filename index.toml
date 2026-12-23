@@ -1145,10 +1145,6 @@ file = "mods/sable-neoforge-1.21.1-2.0.6.jar"
 hash = "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2"
 
 [[files]]
-file = "mods/sodium-extra-neoforge-0.9.5+mc1.21.1.jar"
-hash = "37c33efdee16fc515392fd422b6ec8769cbc1079f6a2eb6cff2072411d511faf"
-
-[[files]]
 file = "mods/sodium-neoforge.pw.toml"
 hash = "d93def030863af198c7e7adfe9f93e29cbf15952706d20c715732a22e13be5a2"
 metafile = true
@@ -1208,4 +1204,14 @@ hash = "0be723dc4cc9b082a305a6891f75ebac1d3f539a08e3bcea32a62a5ed4c6a060"
 [[files]]
 file = "mods/world-host.pw.toml"
 hash = "9355959672f50fd8027c9260fac7de121b6b98b6ca19cf70627ef817ebfd09cc"
+metafile = true
+
+[[files]]
+file = "mods/veil.pw.toml"
+hash = "25c56a2f5ecf274229d3786e42acd5ece0258e31894f3b1d5a3ae4398d01047b"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "56ceb8f51f2a71b2f28294afd344d5371460fcce6dd3594a64bc9420b6c52c64"
 metafile = true

@@ -1,0 +1,8 @@
+name = "Sodium Extra"
+filename = "sodium-extra-neoforge-0.9.7-mc1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://edge.forgecdn.net/files/1014/0836/sodium-extra-neoforge-0.9.7-mc1.21.1.jar"
+hash-format = "sha1"
+hash = "0aec371cd06c476d8983ef9111ef0ae6a35a2c71"
