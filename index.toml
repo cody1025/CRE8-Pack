@@ -873,8 +873,9 @@ file = "mods/aeroworks-1.5.0.jar"
 hash = "7e9745569a75eb613a9f75c9308aa2c806d3f0fab3a272d98647a13d3fa41641"
 
 [[files]]
-file = "mods/architectury-13.0.11-neoforge.jar"
-hash = "9cc92f2c09533fc5482c60f993bd891c655a0e32b637037cdcb7c2b23adedeeb"
+file = "mods/architectury.pw.toml"
+hash = "2b76ed836cd3f2de485c58cba896a68116427a56be02d6001e7d62a6daf92312"
+metafile = true
 
 [[files]]
 file = "mods/baguettelib-1.21.1-NeoForge-2.0.7.jar"
