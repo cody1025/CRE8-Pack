@@ -1129,8 +1129,9 @@ hash = "e1dc3f4c7cb2d6c76d84a4c0a86d2ef15a7c79ecf5c298cdcb6dc27bb5da98cd"
 metafile = true
 
 [[files]]
-file = "mods/railways-0.2.1+neoforge-mc1.21.1.jar"
-hash = "b7636c8b1b0352ed1a130dfe67f8bb574e2fc08803ed1cda4d3ea00505193914"
+file = "mods/railways.pw.toml"
+hash = "1da9d07679fcffeba423704cdf56e21b4fbddbec8596223df150c48ddd6ea843"
+metafile = true
 
 [[files]]
 file = "mods/rhino-2101.2.8-build.91.jar"
