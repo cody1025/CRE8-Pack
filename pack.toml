@@ -1,6 +1,6 @@
 name = "CRE8 SMP"
 author = "cody"
-version = "1.0.4"
+version = "1.0.5"
 pack-format = "packwiz:1.1.0"
 
 [index]
@@ -10,4 +10,4 @@ hash = "bd60707041426ee3179ef4e9c4fafc9ffa9a2473ae7f27d2ae51496dbbb0ef24"
 
 [versions]
 minecraft = "1.21.1"
-neoforge = "21.1.265"
+neoforge = "21.1.268"
